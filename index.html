@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leave Assistant Agent | Si2Tech</title>
+  <style>
+    /* Reset and Base */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #2A5298, #1E3C72);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    /* Header */
+    header {
+      background: #0D1B4C;
+      padding: 1rem 0;
+      font-size: 1.8rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      color: #fff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Main Content */
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .content-box {
+      background: #ffffff15;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 12px;
+      padding: 2.5rem 2rem;
+      max-width: 600px;
+      width: 90%;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .content-box h1 {
+      font-size: 2rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .content-box p {
+      font-size: 1rem;
+      line-height: 1.6;
+      opacity: 0.95;
+    }
+
+    /* Footer */
+    footer {
+      background: #0D1B4C;
+      padding: 1rem 0;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .chatbot-footer {
+      margin-top: 5px;
+      color: #FFD700;
+      font-style: italic;
+      font-size: 0.85rem;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 600px) {
+      .content-box {
+        padding: 1.5rem;
+      }
+      .content-box h1 {
+        font-size: 1.6rem;
+      }
+      .content-box p {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>Leave Assistant Agent</header>
+
+  <main>
+    <div class="content-box">
+      <h1>Welcome to Leave Assistant Agent</h1>
+      <p>Your intelligent assistant for managing employee leave policies and queries efficiently.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div>© 2025 Si2Tech Leave Agent</div>
+    <div class="chatbot-footer">Chat assistant will appear here soon...</div>
+  </footer>
+
+  <!-- Salesforce Embedded Messaging -->
+  <script type='text/javascript'>
+    function initEmbeddedMessaging() {
+      try {
+        embeddedservice_bootstrap.settings.language = 'en_US';
+        embeddedservice_bootstrap.init(
+          '00DgK000006B4mS',
+          'Final_Leave_Messaging_Setting',
+          'https://orgfarm-11aa8560f7-dev-ed.develop.my.site.com/ESWFinalLeaveMessaging1762450510144',
+          {
+            scrt2URL: 'https://orgfarm-11aa8560f7-dev-ed.develop.my.salesforce-scrt.com'
+          }
+        );
+      } catch (err) {
+        console.error('Error loading Embedded Messaging: ', err);
+      }
+    };
+  </script>
+
+  <script type='text/javascript' src='https://orgfarm-11aa8560f7-dev-ed.develop.my.site.com/ESWFinalLeaveMessaging1762450510144/assets/js/bootstrap.min.js' onload='initEmbeddedMessaging()'></script>
+
+</body>
+</html>
